@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grant-review-kit",
+  "version": "0.1.0",
+  "description": "Compare a nonprofit's approved facts with a funder's actual requirements and draft a field-by-field grant review with source references.",
+  "author": {"name": "CJCC"},
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Grant Review Kit",
+        "shortDescription": "Check eligibility and draft answers with sources",
+        "developerName": "CJCC",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Compare the funder's guidelines with the program description I provide. Which requirements can we document?",
+          "Review these application questions and draft answers from our approved facts. Show me the missing items."
+        ]
+      }
+    }
+  }
+}

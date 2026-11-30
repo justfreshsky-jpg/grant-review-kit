@@ -1,0 +1,19 @@
+{
+  "name": "grant-review-tools",
+  "interface": {
+    "displayName": "Grant Review Tools"
+  },
+  "plugins": [
+    {
+      "name": "grant-review-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/grant-review-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
